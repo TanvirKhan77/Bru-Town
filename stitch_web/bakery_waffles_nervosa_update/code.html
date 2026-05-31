@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu - Pastry, Bakery, Waffle &amp; Pancake</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1d1d03",
+                        "tertiary": "#25686a",
+                        "on-primary-fixed": "#2f1500",
+                        "on-tertiary-fixed": "#002021",
+                        "inverse-on-surface": "#f5f3c7",
+                        "surface-variant": "#e6e5b9",
+                        "secondary-fixed": "#fedcbe",
+                        "inverse-primary": "#ffb77d",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#92d2d3",
+                        "secondary": "#725a42",
+                        "secondary-fixed-dim": "#e1c1a4",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#554336",
+                        "primary-container": "#f28c28",
+                        "surface-bright": "#fefccf",
+                        "surface-container-highest": "#e6e5b9",
+                        "outline-variant": "#dbc2b0",
+                        "on-error-container": "#93000a",
+                        "surface": "#fefccf",
+                        "primary-fixed-dim": "#ffb77d",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#71b0b2",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#004244",
+                        "primary-fixed": "#ffdcc3",
+                        "on-secondary-fixed": "#291806",
+                        "on-surface": "#1d1d03",
+                        "inverse-surface": "#323214",
+                        "surface-container-high": "#eceabe",
+                        "background": "#fefccf",
+                        "tertiary-fixed": "#aeeef0",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#796048",
+                        "on-primary-container": "#5d2f00",
+                        "surface-tint": "#914d00",
+                        "outline": "#887364",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#6e3900",
+                        "surface-container": "#f2f0c4",
+                        "secondary-container": "#fedcbe",
+                        "primary": "#914d00",
+                        "surface-container-low": "#f8f6c9",
+                        "surface-dim": "#dedcb1",
+                        "on-tertiary-fixed-variant": "#004f51",
+                        "on-secondary-fixed-variant": "#59422c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "container-max": "1200px",
+                        "lg": "48px",
+                        "xl": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Bricolage Grotesque"],
+                        "headline-lg-mobile": ["Bricolage Grotesque"],
+                        "price-tag": ["Bricolage Grotesque"],
+                        "headline-lg": ["Bricolage Grotesque"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "menu-item-title": ["Literata"],
+                        "headline-md": ["Bricolage Grotesque"],
+                        "menu-item-description": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "price-tag": ["16px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "menu-item-title": ["18px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "menu-item-description": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen font-menu-item-description">
+<!-- Top Navigation Web -->
+<header class="hidden md:flex justify-between items-center px-gutter py-md w-full max-w-container-max mx-auto bg-surface shadow-sm docked full-width top-0 z-50">
+<div class="flex items-center">
+<img alt="BruTown &amp; Nervosa" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd2uH8E3trRUaD1H9EfPW7kT3VrJLLGv5FSAlpGZtk7LTE69DLFyeTQ-QZPkaQDo-XX36rBuOdeaWTjoZ524GANdWDBW-dwQO6Icbk-sONOrL96q8BGcvf5DH_AoQ7VU0Vid0XWDgFFl4zeFW35ieoRa3-vGpU_dFwhRXwIKWNVcZqTDD_DAp4kvw5CnqZuttZK2LGu7JWbhRWNBe34bxC35sgZdM7ULrQ4rxaV71lVTyk28VRzelow74TtP0iOsiuXGCOEMXZbNI"/>
+</div>
+<nav class="flex gap-md">
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">Menu</a>
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">Locations</a>
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">About</a>
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">Catering</a>
+</nav>
+<button class="bg-primary text-on-primary px-sm py-xs rounded-lg font-label-caps text-label-caps hover:bg-surface-tint transition-colors duration-200">Order Online</button>
+</header>
+<main class="max-w-container-max mx-auto px-gutter py-xl pb-32 md:pb-xl flex flex-col gap-xl">
+<!-- Page Title Section -->
+<section class="text-center md:text-left mb-lg">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-sm">Pastry, Bakery, Waffle &amp; Pancake</h1>
+<p class="font-menu-item-description text-menu-item-description text-secondary max-w-2xl">Indulge in our selection of morning classics, baked fresh daily with love and the finest ingredients.</p>
+</section>
+<!-- Pastry Category -->
+<section class="relative bg-surface p-md md:p-lg rounded-xl shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-md text-headline-md text-primary-container border-b border-secondary/20 pb-sm mb-md flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">cake</span>
+                Pastry
+            </h2>
+<div class="flex flex-col gap-0">
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Blueberry Cheesecake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        270+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Nutella Cheesecake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        275+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Biscoff Cheesecake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        370+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Oreo Cheesecake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        240+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Mango Cheesecake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        210+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Lemon Cheesecake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        240+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Cheese Brownie</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        200+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chocolate Caramel Cake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        200+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Tiramisu</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        240+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Red Velvet</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        240+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chocolate Tart</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        210+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Crème Brûlée</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        180+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Nutella Cupcake</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        170+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Caramel Éclair</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        100+
+                    </div>
+</article>
+</div>
+</section>
+<!-- Bakery Category -->
+<section class="relative bg-surface p-md md:p-lg rounded-xl shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-md text-headline-md text-primary-container border-b border-secondary/20 pb-sm mb-md flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bakery_dining</span>
+                Bakery
+            </h2>
+<div class="flex flex-col gap-0">
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Butter Croissant</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        150+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chocolate Croissant</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        230+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Korean Sausage Bun</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        160+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chicken Puff</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        150+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Crispy Chicken Pizza Bun</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        160+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chicken Shawarma Bun</h3>
+</div>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        170+
+                    </div>
+</article>
+</div>
+</section>
+<!-- Waffle & Pancake Category -->
+<section class="relative bg-surface p-md md:p-lg rounded-xl shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-md text-headline-md text-primary-container border-b border-secondary/20 pb-sm mb-md flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">breakfast_dining</span>
+                Waffle &amp; Pancake
+            </h2>
+<div class="flex flex-col gap-0">
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Vanilla Waffle</h3>
+</div>
+<p class="font-menu-item-description text-menu-item-description text-secondary">Topped with cream-cheese &amp; maple syrup.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        350+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Red Velvet Waffle</h3>
+</div>
+<p class="font-menu-item-description text-menu-item-description text-secondary">Topped with cream-cheese &amp; maple syrup.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        370+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Vanilla Pancake</h3>
+</div>
+<p class="font-menu-item-description text-menu-item-description text-secondary">Topped with cream-cheese &amp; maple syrup.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        350+
+                    </div>
+</article>
+<article class="flex justify-between items-start py-sm border-b border-secondary/20 last:border-b-0 group hover:bg-surface-variant/30 transition-colors p-sm rounded-lg -mx-sm">
+<div class="flex-1 pr-md">
+<div class="flex items-center gap-xs mb-xs">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Red Velvet Pancake</h3>
+</div>
+<p class="font-menu-item-description text-menu-item-description text-secondary">Topped with cream-cheese &amp; maple syrup.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                        370+
+                    </div>
+</article>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Mobile -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden bg-surface-container shadow-lg docked full-width bottom-0 rounded-t-xl">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined mb-1">menu_book</span>
+<span class="font-label-caps text-label-caps">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:bg-surface-variant transition-colors p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:bg-surface-variant transition-colors p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">favorite</span>
+<span class="font-label-caps text-label-caps">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:bg-surface-variant transition-colors p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">shopping_bag</span>
+<span class="font-label-caps text-label-caps">Cart</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-xl px-gutter flex flex-col items-center gap-base text-center max-w-container-max mx-auto bg-surface border-t border-secondary/20 relative mb-16 md:mb-0">
+<p class="font-menu-item-description text-menu-item-description text-error font-bold uppercase tracking-wide">
+            V.A.T. and S.D. (where applicable) are included. Only 5% Service Charge Applicable
+        </p>
+<div class="flex gap-md mt-sm">
+<a class="font-menu-item-description text-menu-item-description text-secondary hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="font-menu-item-description text-menu-item-description text-secondary hover:text-primary underline transition-all" href="#">Contact Us</a>
+<a class="font-menu-item-description text-menu-item-description text-secondary hover:text-primary underline transition-all" href="#">Nutrition Info</a>
+</div>
+<p class="font-menu-item-description text-menu-item-description text-secondary mt-sm">
+            © 2024 BruTown Hospitality Group. Prices include VAT.
+        </p>
+<div class="mt-lg flex justify-between w-full items-end opacity-50 pointer-events-none">
+<div class="w-16 h-16 border-2 border-dashed border-secondary flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-secondary">qr_code_2</span>
+</div>
+<div class="w-24 h-24 flex items-center justify-center">
+<img alt="BruTown &amp; Nervosa" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd2uH8E3trRUaD1H9EfPW7kT3VrJLLGv5FSAlpGZtk7LTE69DLFyeTQ-QZPkaQDo-XX36rBuOdeaWTjoZ524GANdWDBW-dwQO6Icbk-sONOrL96q8BGcvf5DH_AoQ7VU0Vid0XWDgFFl4zeFW35ieoRa3-vGpU_dFwhRXwIKWNVcZqTDD_DAp4kvw5CnqZuttZK2LGu7JWbhRWNBe34bxC35sgZdM7ULrQ4rxaV71lVTyk28VRzelow74TtP0iOsiuXGCOEMXZbNI"/>
+</div>
+</div>
+</footer>
+</body></html>

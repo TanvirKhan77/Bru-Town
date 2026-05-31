@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard - Orders</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;700;800&amp;family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&amp;family=Plus+Jakarta+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#fedcbe",
+                      "on-primary-fixed": "#2f1500",
+                      "on-background": "#1d1d03",
+                      "primary-fixed": "#ffdcc3",
+                      "on-primary-fixed-variant": "#6e3900",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#291806",
+                      "surface-variant": "#e6e5b9",
+                      "primary-container": "#f28c28",
+                      "surface-container-low": "#f8f6c9",
+                      "surface-container": "#f2f0c4",
+                      "outline": "#887364",
+                      "error-container": "#ffdad6",
+                      "tertiary-container": "#71b0b2",
+                      "on-tertiary-fixed-variant": "#004f51",
+                      "secondary-fixed-dim": "#e1c1a4",
+                      "outline-variant": "#dbc2b0",
+                      "primary-fixed-dim": "#ffb77d",
+                      "inverse-on-surface": "#f5f3c7",
+                      "inverse-primary": "#ffb77d",
+                      "surface-dim": "#dedcb1",
+                      "error": "#ba1a1a",
+                      "on-surface": "#1d1d03",
+                      "tertiary-fixed": "#aeeef0",
+                      "surface-tint": "#914d00",
+                      "surface-container-highest": "#e6e5b9",
+                      "tertiary": "#25686a",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed-variant": "#59422c",
+                      "inverse-surface": "#323214",
+                      "surface-container-high": "#eceabe",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "secondary": "#725a42",
+                      "on-surface-variant": "#554336",
+                      "on-tertiary-container": "#004244",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed": "#002021",
+                      "on-secondary-container": "#796048",
+                      "background": "#fefccf",
+                      "tertiary-fixed-dim": "#92d2d3",
+                      "secondary-container": "#fedcbe",
+                      "on-primary-container": "#5d2f00",
+                      "primary": "#914d00",
+                      "on-error-container": "#93000a",
+                      "surface": "#fefccf",
+                      "surface-bright": "#fefccf"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "24px",
+                      "base": "8px",
+                      "xl": "64px",
+                      "lg": "48px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "xs": "4px",
+                      "sm": "12px"
+              },
+              "fontFamily": {
+                      "menu-item-title": [
+                              "Literata"
+                      ],
+                      "headline-md": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "menu-item-description": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "price-tag": [
+                              "Bricolage Grotesque"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "menu-item-title": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "menu-item-description": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "price-tag": [
+                              "16px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        /* Soft, warm-tinted shadow for modals/cards as per style guidance */
+        .ambient-shadow {
+            box-shadow: 0 10px 30px -5px rgba(75, 54, 33, 0.12);
+        }
+        /* Button press effect */
+        .btn-press:active {
+            box-shadow: inset 0 2px 4px rgba(75, 54, 33, 0.2);
+            transform: scale(0.98);
+        }
+      </style>
+</head>
+<body class="antialiased min-h-screen flex font-menu-item-description text-menu-item-description">
+<!-- SideNavBar (Web Only) -->
+<nav class="hidden md:flex flex-col fixed left-0 top-0 h-full z-40 p-md w-64 border-r border-outline-variant/20 bg-surface-container-low dark:bg-surface-dim shadow-sm justify-between">
+<div>
+<div class="mb-lg flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img alt="Cafe Admin Profile" class="w-full h-full object-cover" data-alt="A close-up, high-quality photograph of a warm, inviting latte art in a ceramic cup, serving as an avatar placeholder. The lighting is soft and natural, suggesting a sunny morning in a high-end specialty cafe. The aesthetic embodies the 'Sophisticatedly Cozy' style, utilizing a warm palette of roasted coffee browns and creamy whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBntmEnuXa1hA_lXISuwQe3xqnAPPxw2YXB3EZoMRLTMIOUe54U2Ufz1AaWMfJ6JnnY8kvFPq7BeAn0916Aiz_I8bi5EF1rGGbpIWjwlSe_dRosYkKs_jCJVpxAtxFdGcWmPw-JOuCa_t7Tw50CNhLnEkZgbSzYDKyLA4lkKRd5INFIJORgr4RbhSme7tda2YURk65GtoG4Stigej08aZQJGZ3s4PUce8IRvNNSQhVaIAIYEI5ft6Q6pKRqIfotHj0wFACmQGsV918"/>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">The Warm Roast</h2>
+<p class="text-on-surface-variant font-label-caps text-label-caps">Main Street Branch</p>
+</div>
+</div>
+<button class="w-full mb-lg py-sm px-md rounded-full bg-primary-container text-on-primary-container font-price-tag text-price-tag btn-press transition-all flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                New Quick Order
+            </button>
+<ul class="space-y-sm">
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-primary-container bg-primary-container dark:bg-primary-fixed-dim dark:text-on-primary-fixed font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+                        Orders
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">restaurant</span>
+                        Kitchen
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">payments</span>
+                        Payments
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+                        Delivery
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">table_restaurant</span>
+                        Table Reservations
+                    </a>
+</li>
+</ul>
+</div>
+<ul class="space-y-sm mt-auto pt-md border-t border-outline-variant/20">
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+                    Settings
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-sm p-sm rounded-xl font-menu-item-title text-menu-item-title text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">help</span>
+                    Support
+                </a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 flex flex-col min-h-screen max-w-[1200px] mx-auto w-full">
+<!-- TopAppBar (Mobile & Web) -->
+<header class="flex justify-between items-center w-full px-lg py-sm sticky top-0 z-50 backdrop-blur-md bg-surface/95 dark:bg-surface-dim/95 border-b border-outline-variant/20">
+<div class="flex items-center gap-md">
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">Admin Console</h1>
+</div>
+<div class="flex items-center gap-md">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="pl-xl pr-sm py-sm rounded-full bg-surface-container border-b border-outline/40 focus:border-outline focus:border-b-2 outline-none transition-all w-64 font-menu-item-description text-menu-item-description text-on-surface placeholder:text-on-surface-variant" placeholder="Search orders..." type="text"/>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">storefront</span>
+</button>
+<div class="w-10 h-10 rounded-full overflow-hidden md:hidden">
+<img alt="Manager Avatar" class="w-full h-full object-cover" data-alt="A close-up, high-quality photograph of a warm, inviting latte art in a ceramic cup, serving as an avatar placeholder. The lighting is soft and natural, suggesting a sunny morning in a high-end specialty cafe. The aesthetic embodies the 'Sophisticatedly Cozy' style, utilizing a warm palette of roasted coffee browns and creamy whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNBgecifb62pME13oYWN63xLWhRORaHBeuJ9cGM_it_OGRf3Zp8eMivmJUcpt47l14DkB74oVblYhe5lah69B0d5dCv_r6ImTRtN955yKiKGvnHGQKI3Gw5lwV4l2jodUPbDfMhS6k4EDlzhUC9h0EuFUnFCbMmAquI6rLovpwo6hqRj69mMWN-ZhRYvfA-GRHy5wrzUDRXF4PIRaFNhWsqD1jUNRXS5P-eRxDUv9AwX0yYx3sSvLfRmhBCdRSa7CPkwd0cjMcK6c"/>
+</div>
+</div>
+</header>
+<!-- Dashboard Canvas -->
+<div class="p-md md:p-lg flex-1 overflow-y-auto">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-xs">Active Orders</h2>
+<p class="text-on-surface-variant">Manage today's ongoing requests.</p>
+</div>
+<div class="flex gap-sm">
+<button class="px-md py-sm rounded-full border border-outline text-on-surface hover:bg-surface-variant/30 transition-colors font-price-tag text-price-tag">Filter</button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-md items-start">
+<!-- Active Orders List (Takes up 8 columns on large screens) -->
+<div class="lg:col-span-8 space-y-md">
+<!-- Order Card: New -->
+<div class="bg-surface-container-lowest rounded-xl p-md ambient-shadow border border-outline-variant/30 relative overflow-hidden group">
+<!-- Subtle line art background hint -->
+<div class="absolute -right-10 -bottom-10 opacity-[0.03] text-primary pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined" style="font-size: 150px;">coffee</span>
+</div>
+<div class="flex justify-between items-start mb-sm relative z-10">
+<div class="flex items-center gap-sm">
+<span class="bg-error-container text-on-error-container px-sm py-xs rounded-full font-label-caps text-label-caps">New</span>
+<span class="font-price-tag text-price-tag text-on-surface">#ORD-092</span>
+</div>
+<span class="text-on-surface-variant font-label-caps text-label-caps">2 mins ago</span>
+</div>
+<div class="flex justify-between items-center mb-md relative z-10">
+<div>
+<h3 class="font-menu-item-title text-menu-item-title text-primary">Table 4</h3>
+<p class="text-on-surface-variant">Eleanor R.</p>
+</div>
+<div class="text-right">
+<p class="font-price-tag text-price-tag text-primary">$24.50</p>
+</div>
+</div>
+<div class="border-t border-outline/20 pt-sm relative z-10">
+<ul class="space-y-xs text-on-surface">
+<li class="flex justify-between">
+<span>2x Oat Milk Latte (Large)</span>
+</li>
+<li class="flex justify-between">
+<span>1x Almond Croissant</span>
+</li>
+</ul>
+</div>
+<div class="mt-md flex gap-sm relative z-10">
+<button class="flex-1 bg-primary-container text-on-primary-container py-sm rounded-lg font-price-tag text-price-tag btn-press transition-all text-center">Accept &amp; Prep</button>
+</div>
+</div>
+<!-- Order Card: Preparing -->
+<div class="bg-surface-container-lowest rounded-xl p-md ambient-shadow border border-outline-variant/30 relative overflow-hidden group">
+<div class="absolute -right-10 -bottom-10 opacity-[0.03] text-primary pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined" style="font-size: 150px;">blender</span>
+</div>
+<div class="flex justify-between items-start mb-sm relative z-10">
+<div class="flex items-center gap-sm">
+<span class="bg-secondary-container text-on-secondary-container px-sm py-xs rounded-full font-label-caps text-label-caps">Preparing</span>
+<span class="font-price-tag text-price-tag text-on-surface">#ORD-091</span>
+</div>
+<span class="text-on-surface-variant font-label-caps text-label-caps">8 mins ago</span>
+</div>
+<div class="flex justify-between items-center mb-md relative z-10">
+<div>
+<h3 class="font-menu-item-title text-menu-item-title text-primary">Takeaway</h3>
+<p class="text-on-surface-variant">Marcus T.</p>
+</div>
+<div class="text-right">
+<p class="font-price-tag text-price-tag text-primary">$18.00</p>
+</div>
+</div>
+<div class="border-t border-outline/20 pt-sm relative z-10">
+<ul class="space-y-xs text-on-surface">
+<li class="flex justify-between">
+<span>1x Pour Over (Ethiopia Yirgacheffe)</span>
+</li>
+<li class="flex justify-between">
+<span>1x Avocado Toast</span>
+<span class="bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded-full text-[10px] uppercase font-bold tracking-wider">Vegan</span>
+</li>
+</ul>
+</div>
+<div class="mt-md flex gap-sm relative z-10">
+<button class="flex-1 bg-surface-variant text-on-surface-variant py-sm rounded-lg font-price-tag text-price-tag btn-press transition-all text-center border border-outline/30">Mark Ready</button>
+</div>
+</div>
+</div>
+<!-- Right Sidebar / Quick Actions (Takes up 4 columns on large screens) -->
+<div class="lg:col-span-4 space-y-md">
+<!-- Quick Order Form Entry -->
+<div class="bg-surface-container-low rounded-xl p-md border border-outline-variant/40 ambient-shadow">
+<div class="flex items-center gap-sm mb-md pb-sm border-b border-outline/20">
+<span class="material-symbols-outlined text-primary">bolt</span>
+<h3 class="font-headline-md text-headline-md text-primary">Quick Entry</h3>
+</div>
+<form class="space-y-md">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-xs">Customer Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline/40 focus:border-outline focus:ring-0 px-0 py-xs text-on-surface font-menu-item-description text-menu-item-description transition-colors" placeholder="e.g. Jane D." type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-xs">Type</label>
+<select class="w-full bg-transparent border-0 border-b border-outline/40 focus:border-outline focus:ring-0 px-0 py-xs text-on-surface font-menu-item-description text-menu-item-description appearance-none">
+<option>Dine-in</option>
+<option>Takeaway</option>
+</select>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-xs">Table (Optional)</label>
+<input class="w-full bg-transparent border-0 border-b border-outline/40 focus:border-outline focus:ring-0 px-0 py-xs text-on-surface font-menu-item-description text-menu-item-description" placeholder="#" type="text"/>
+</div>
+</div>
+<button class="w-full mt-sm py-sm rounded-lg bg-surface text-primary border border-primary font-price-tag text-price-tag hover:bg-primary/5 transition-colors flex items-center justify-center gap-xs" type="button">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+                                Add Items
+                            </button>
+</form>
+</div>
+<!-- System Status Mini Card -->
+<div class="bg-tertiary-container/20 rounded-xl p-md border border-tertiary-container/30">
+<h4 class="font-menu-item-title text-menu-item-title text-on-tertiary-container mb-sm">Kitchen Load</h4>
+<div class="flex items-center gap-md">
+<div class="w-full bg-surface-variant rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 65%"></div>
+</div>
+<span class="font-price-tag text-price-tag text-on-surface">65%</span>
+</div>
+<p class="text-on-surface-variant text-xs mt-xs">Est. wait time: ~12 mins</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

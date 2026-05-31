@@ -1,0 +1,109 @@
+
+> stitch-web-next@1.0.0 dev
+> next dev -H 127.0.0.1 -p 3010
+
+  ▲ Next.js 14.2.35
+  - Local:        http://127.0.0.1:3010
+  - Network:      http://127.0.0.1:3010
+
+ ✓ Starting...
+ ✓ Ready in 2.1s
+ ○ Compiling /menu/[slug]/[itemId] ...
+ ⚠ ./node_modules/@protobufjs/inquire/index.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@protobufjs/inquire/index.js
+./node_modules/protobufjs/src/util/minimal.js
+./node_modules/protobufjs/src/index-minimal.js
+./node_modules/protobufjs/src/index-light.js
+./node_modules/protobufjs/src/index.js
+./node_modules/protobufjs/index.js
+./node_modules/@grpc/proto-loader/build/src/index.js
+./node_modules/@firebase/firestore/dist/index.node.mjs
+./node_modules/firebase/firestore/dist/index.mjs
+./lib/firestore.ts
+./lib/stitch-menu.ts
+./app/menu/[slug]/page.tsx
+ GET /order 200 in 6197ms
+ GET / 200 in 6536ms
+ GET /menu/bites-bowls 200 in 6886ms
+ GET /menu/beverages/espresso 200 in 6546ms
+ ⚠ ./node_modules/@protobufjs/inquire/index.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@protobufjs/inquire/index.js
+./node_modules/protobufjs/src/util/minimal.js
+./node_modules/protobufjs/src/index-minimal.js
+./node_modules/protobufjs/src/index-light.js
+./node_modules/protobufjs/src/index.js
+./node_modules/protobufjs/index.js
+./node_modules/@grpc/proto-loader/build/src/index.js
+./node_modules/@firebase/firestore/dist/index.node.mjs
+./node_modules/firebase/firestore/dist/index.mjs
+./lib/firestore.ts
+./lib/stitch-menu.ts
+./app/menu/[slug]/page.tsx
+ ⚠ ./node_modules/@protobufjs/inquire/index.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@protobufjs/inquire/index.js
+./node_modules/protobufjs/src/util/minimal.js
+./node_modules/protobufjs/src/index-minimal.js
+./node_modules/protobufjs/src/index-light.js
+./node_modules/protobufjs/src/index.js
+./node_modules/protobufjs/index.js
+./node_modules/@grpc/proto-loader/build/src/index.js
+./node_modules/@firebase/firestore/dist/index.node.mjs
+./node_modules/firebase/firestore/dist/index.mjs
+./lib/firestore.ts
+./lib/stitch-menu.ts
+./app/menu/[slug]/page.tsx
+ GET /auth 200 in 910ms
+ GET /reservation 200 in 979ms
+ GET /about 200 in 938ms
+ GET /dashboard 200 in 791ms
+ ⚠ ./node_modules/@protobufjs/inquire/index.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@protobufjs/inquire/index.js
+./node_modules/protobufjs/src/util/minimal.js
+./node_modules/protobufjs/src/index-minimal.js
+./node_modules/protobufjs/src/index-light.js
+./node_modules/protobufjs/src/index.js
+./node_modules/protobufjs/index.js
+./node_modules/@grpc/proto-loader/build/src/index.js
+./node_modules/@firebase/firestore/dist/index.node.mjs
+./node_modules/firebase/firestore/dist/index.mjs
+./lib/firestore.ts
+./lib/stitch-menu.ts
+./app/menu/[slug]/page.tsx
+ ⚠ ./node_modules/@protobufjs/inquire/index.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@protobufjs/inquire/index.js
+./node_modules/protobufjs/src/util/minimal.js
+./node_modules/protobufjs/src/index-minimal.js
+./node_modules/protobufjs/src/index-light.js
+./node_modules/protobufjs/src/index.js
+./node_modules/protobufjs/index.js
+./node_modules/@grpc/proto-loader/build/src/index.js
+./node_modules/@firebase/firestore/dist/index.node.mjs
+./node_modules/firebase/firestore/dist/index.mjs
+./lib/firestore.ts
+./lib/stitch-menu.ts
+./app/menu/[slug]/page.tsx
+ ✓ Compiled /dashboard in 398ms (304 modules)
+ ✓ Compiled in 593ms (304 modules)
+ ✓ Compiled in 273ms (304 modules)
+ ✓ Compiled in 185ms (304 modules)
+ ✓ Compiled in 128ms (304 modules)
+ ✓ Compiled in 370ms (304 modules)
+ ✓ Compiled in 192ms (304 modules)
+ ✓ Compiled in 164ms (304 modules)
+ ✓ Compiled in 149ms (304 modules)
+[?25h

@@ -1,0 +1,50 @@
+
+> stitch-web-next@1.0.0 dev
+> next dev -H 127.0.0.1 -p 3010
+
+  ▲ Next.js 14.2.35
+  - Local:        http://127.0.0.1:3010
+  - Network:      http://127.0.0.1:3010
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling /menu/[slug]/[itemId] ...
+ ⚠ ./node_modules/@protobufjs/inquire/index.js
+Critical dependency: the request of a dependency is an expression
+
+Import trace for requested module:
+./node_modules/@protobufjs/inquire/index.js
+./node_modules/protobufjs/src/util/minimal.js
+./node_modules/protobufjs/src/index-minimal.js
+./node_modules/protobufjs/src/index-light.js
+./node_modules/protobufjs/src/index.js
+./node_modules/protobufjs/index.js
+./node_modules/@grpc/proto-loader/build/src/index.js
+./node_modules/@firebase/firestore/dist/index.node.mjs
+./node_modules/firebase/firestore/dist/index.mjs
+./lib/firestore.ts
+./lib/stitch-menu.ts
+./app/menu/[slug]/[itemId]/page.tsx
+ GET /menu/bites-bowls 200 in 8401ms
+ GET /menu/beverages/espresso 200 in 8403ms
+ ✓ Compiled /menu/[slug]/[itemId] in 547ms (293 modules)
+ ✓ Compiled in 383ms (293 modules)
+ ✓ Compiled in 270ms (293 modules)
+ ✓ Compiled in 204ms (293 modules)
+ ✓ Compiled in 211ms (293 modules)
+ ✓ Compiled in 181ms (293 modules)
+ ✓ Compiled in 185ms (293 modules)
+ ✓ Compiled in 184ms (293 modules)
+ ✓ Compiled in 163ms (293 modules)
+ ✓ Compiled in 250ms (293 modules)
+ ✓ Compiled in 170ms (293 modules)
+ ✓ Compiled in 170ms (293 modules)
+ ✓ Compiled in 215ms (293 modules)
+ ✓ Compiled in 195ms (293 modules)
+ ✓ Compiled in 341ms (293 modules)
+ ✓ Compiled in 401ms (293 modules)
+ ✓ Compiled in 332ms (293 modules)
+ ✓ Compiled in 173ms (293 modules)
+ ✓ Compiled in 167ms (293 modules)
+ ✓ Compiled in 394ms (293 modules)
+[?25h

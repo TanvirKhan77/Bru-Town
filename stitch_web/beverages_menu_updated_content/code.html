@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Coffee &amp; Chilled Beverages - BruTown &amp; Nervosa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&amp;family=Literata:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-background": "#1d1d03",
+                      "tertiary": "#25686a",
+                      "on-primary-fixed": "#2f1500",
+                      "on-tertiary-fixed": "#002021",
+                      "inverse-on-surface": "#f5f3c7",
+                      "surface-variant": "#e6e5b9",
+                      "secondary-fixed": "#fedcbe",
+                      "inverse-primary": "#ffb77d",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed-dim": "#92d2d3",
+                      "secondary": "#725a42",
+                      "secondary-fixed-dim": "#e1c1a4",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#554336",
+                      "primary-container": "#f28c28",
+                      "surface-bright": "#fefccf",
+                      "surface-container-highest": "#e6e5b9",
+                      "outline-variant": "#dbc2b0",
+                      "on-error-container": "#93000a",
+                      "surface": "#fefccf",
+                      "primary-fixed-dim": "#ffb77d",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#71b0b2",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#004244",
+                      "primary-fixed": "#ffdcc3",
+                      "on-secondary-fixed": "#291806",
+                      "on-surface": "#1d1d03",
+                      "inverse-surface": "#323214",
+                      "surface-container-high": "#eceabe",
+                      "background": "#fefccf",
+                      "tertiary-fixed": "#aeeef0",
+                      "error-container": "#ffdad6",
+                      "on-secondary-container": "#796048",
+                      "on-primary-container": "#5d2f00",
+                      "surface-tint": "#914d00",
+                      "outline": "#887364",
+                      "on-tertiary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed-variant": "#6e3900",
+                      "surface-container": "#f2f0c4",
+                      "secondary-container": "#fedcbe",
+                      "primary": "#914d00",
+                      "surface-container-low": "#f8f6c9",
+                      "surface-dim": "#dedcb1",
+                      "on-tertiary-fixed-variant": "#004f51",
+                      "on-secondary-fixed-variant": "#59422c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "xs": "4px",
+                      "sm": "12px",
+                      "md": "24px",
+                      "container-max": "1200px",
+                      "lg": "48px",
+                      "xl": "64px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bricolage Grotesque"
+                      ],
+                      "price-tag": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "menu-item-title": [
+                              "Literata"
+                      ],
+                      "headline-md": [
+                              "Bricolage Grotesque"
+                      ],
+                      "menu-item-description": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "price-tag": [
+                              "16px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "menu-item-title": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "menu-item-description": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-divider {
+            border-bottom: 1px solid rgba(75, 54, 33, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-dim shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)] sticky top-0 z-50 hidden md:block">
+<div class="flex justify-between items-center px-gutter py-md w-full max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md text-primary dark:text-primary-fixed-dim">
+                BruTown &amp; Nervosa
+            </div>
+<nav class="flex gap-md">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 transition-transform scale-95" href="#">Menu</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary-container transition-colors duration-200" href="#">Locations</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary-container transition-colors duration-200" href="#">About</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-medium hover:text-primary-container transition-colors duration-200" href="#">Catering</a>
+</nav>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-lg font-label-caps text-label-caps hover:bg-primary hover:text-on-primary transition-colors">
+                Order Online
+            </button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter py-lg md:py-xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary text-center mb-xl">Coffee &amp; Chilled Beverages</h1>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg lg:gap-xl">
+<!-- Category: Espresso Drinks -->
+<section class="bg-surface-container rounded-xl p-md shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary-container">local_cafe</span> Espresso Drinks
+                </h2>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Espresso</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">145+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Americano</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">170+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Cappuccino</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">215+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Latte</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">215+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Macchiato</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">200+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Hazelnut Latte</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">280+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Vanilla Latte</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">280+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Caramel Latte</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">280+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">French Vanilla Latte</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">280+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Mocha</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">300+</div>
+</div>
+<div class="flex justify-between items-start">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">White Mocha</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">295+</div>
+</div>
+</div>
+</section>
+<!-- Category: Iced Coffee -->
+<section class="bg-surface-container rounded-xl p-md shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-tertiary-container">ac_unit</span> Iced Coffee
+                </h2>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Iced Americano</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">180+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Iced Coffee</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">220+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Iced Caramel Coffee</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">285+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Iced Vanilla Coffee</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">285+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Iced Hazelnut Latte</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">285+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Iced Mocha / White Mocha</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">310+</div>
+</div>
+<div class="flex justify-between items-start">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Java [Coffee with Ice-Cream]</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">300+</div>
+</div>
+</div>
+</section>
+<!-- Category: Shakes -->
+<section class="bg-surface-container rounded-xl p-md shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary-container">icecream</span> Shakes
+                </h2>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Blueberry Shake</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">255+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Caramel Shake</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">260+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chocolate Shake</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">240+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Goa Lemon</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">250+</div>
+</div>
+<div class="flex justify-between items-start">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Oreo Shake</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">260+</div>
+</div>
+</div>
+</section>
+<!-- Category: Frappe -->
+<section class="bg-surface-container rounded-xl p-md shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-tertiary-container">blender</span> Frappe
+                </h2>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Chocolate Frappe</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">290+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Hazelnut Frappe</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">290+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Mango Frappe</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">290+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Monster Berry Frappe</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">290+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Peach Frappe</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">290+</div>
+</div>
+<div class="flex justify-between items-start">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Strawberry Frappe</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">290+</div>
+</div>
+</div>
+</section>
+<!-- Category: Mocktails -->
+<section class="bg-surface-container rounded-xl p-md shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary-container">local_bar</span> Mocktails
+                </h2>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Blueberry Mojito</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">250+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Blue Moon</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">240+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Virgin Mojito</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">230+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Orange Mojito</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">230+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Coconut Sunrise</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">245+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Coconut Pineapple Sunset</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">250+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Refresh Mint</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">230+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Peach Iced Tea</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">180+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Lemon Iced Tea</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">180+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Green Apple Punch</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">245+</div>
+</div>
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Lemon Mint Punch / Green Mint Punch</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">245+</div>
+</div>
+<div class="flex justify-between items-start">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Brutown Special Orange Mint</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">295+</div>
+</div>
+</div>
+</section>
+<!-- Category: Hot Drinks -->
+<section class="bg-surface-container rounded-xl p-md shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-tertiary-container">emoji_food_beverage</span> Hot Drinks
+                </h2>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start pb-sm text-divider">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Hot Chocolate</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">250+</div>
+</div>
+<div class="flex justify-between items-start">
+<div class="pr-sm">
+<h3 class="font-menu-item-title text-menu-item-title text-on-surface">Tea: Green / Earl Grey / Ginger</h3>
+</div>
+<div class="font-price-tag text-price-tag text-primary flex-shrink-0 mt-1">100+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface-dim border-t border-secondary/20 w-full py-xl px-gutter flex flex-col items-center gap-base text-center max-w-container-max mx-auto mt-auto">
+<p class="font-menu-item-description text-menu-item-description text-secondary dark:text-secondary-fixed-dim max-w-md mx-auto">
+            V.A.T. and S.D. included. Only 5% Service Charge Applicable
+        </p>
+<div class="flex flex-col md:flex-row items-center justify-between w-full mt-lg">
+<div class="w-32 h-32 rounded-lg flex items-center justify-center mb-md md:mb-0">
+<img alt="BruTown Cafe Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoK3L4alcS_EPaDh9oYZqvO2SHhbySLY06rtMWoWyeStmKWsSmHWhqY3x7i2enV8q6B6rSiwi42OzXetuMKa0b_Q4uM3XSq36bV3i01eyXhS2nsUF1ZSfA3X_1AqtZv64P4su04DUJuNCa3kuTl7yWLhXh95CgM0piK3QFl8LG6hf4L4dDfzfA6ZQHZ99D_mfkiLmfazK7FWMRI-BUtwOkWWzsRjjd7Txenm1P57-Rh3W1z03Rf3mnJlCm2Nvnv9zvVQne1jHUAvQ"/>
+</div>
+<div class="flex flex-col items-center md:items-end">
+<div class="font-display-lg text-primary text-headline-lg opacity-50 mb-2">
+                    BruTown &amp; Nervosa
+                </div>
+<div class="flex gap-md font-menu-item-description text-menu-item-description">
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary underline transition-all" href="#">Contact Us</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary underline transition-all" href="#">Nutrition Info</a>
+</div>
+<div class="text-secondary dark:text-secondary-fixed-dim font-menu-item-description text-[12px] mt-sm">
+                    © 2024 BruTown Hospitality Group. Prices include VAT.
+                </div>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<nav class="bg-surface-container dark:bg-surface-container-highest shadow-[0_-4px_20px_rgba(75,54,33,0.08)] fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim hover:bg-surface-variant dark:hover:bg-on-surface-variant/10 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 shadow-inner transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-label-caps text-label-caps mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim hover:bg-surface-variant dark:hover:bg-on-surface-variant/10 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-caps text-label-caps mt-1">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim hover:bg-surface-variant dark:hover:bg-on-surface-variant/10 rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-caps text-label-caps mt-1">Cart</span>
+</a>
+</nav>
+</body></html>

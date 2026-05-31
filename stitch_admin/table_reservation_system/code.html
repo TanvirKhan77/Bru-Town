@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Console - Table Reservations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=Literata:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#fedcbe",
+                      "on-primary-fixed": "#2f1500",
+                      "on-background": "#1d1d03",
+                      "primary-fixed": "#ffdcc3",
+                      "on-primary-fixed-variant": "#6e3900",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#291806",
+                      "surface-variant": "#e6e5b9",
+                      "primary-container": "#f28c28",
+                      "surface-container-low": "#f8f6c9",
+                      "surface-container": "#f2f0c4",
+                      "outline": "#887364",
+                      "error-container": "#ffdad6",
+                      "tertiary-container": "#71b0b2",
+                      "on-tertiary-fixed-variant": "#004f51",
+                      "secondary-fixed-dim": "#e1c1a4",
+                      "outline-variant": "#dbc2b0",
+                      "primary-fixed-dim": "#ffb77d",
+                      "inverse-on-surface": "#f5f3c7",
+                      "inverse-primary": "#ffb77d",
+                      "surface-dim": "#dedcb1",
+                      "error": "#ba1a1a",
+                      "on-surface": "#1d1d03",
+                      "tertiary-fixed": "#aeeef0",
+                      "surface-tint": "#914d00",
+                      "surface-container-highest": "#e6e5b9",
+                      "tertiary": "#25686a",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed-variant": "#59422c",
+                      "inverse-surface": "#323214",
+                      "surface-container-high": "#eceabe",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "secondary": "#725a42",
+                      "on-surface-variant": "#554336",
+                      "on-tertiary-container": "#004244",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed": "#002021",
+                      "on-secondary-container": "#796048",
+                      "background": "#fefccf",
+                      "tertiary-fixed-dim": "#92d2d3",
+                      "secondary-container": "#fedcbe",
+                      "on-primary-container": "#5d2f00",
+                      "primary": "#914d00",
+                      "on-error-container": "#93000a",
+                      "surface": "#fefccf",
+                      "surface-bright": "#fefccf"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "24px",
+                      "base": "8px",
+                      "xl": "64px",
+                      "lg": "48px",
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "xs": "4px",
+                      "sm": "12px"
+              },
+              "fontFamily": {
+                      "menu-item-title": [
+                              "Literata"
+                      ],
+                      "headline-md": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg-mobile": [
+                              "Bricolage Grotesque"
+                      ],
+                      "headline-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "menu-item-description": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Bricolage Grotesque"
+                      ],
+                      "price-tag": [
+                              "Bricolage Grotesque"
+                      ],
+                      "label-caps": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "menu-item-title": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "menu-item-description": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "price-tag": [
+                              "16px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+            background-image: radial-gradient(theme('colors.outline') 1px, transparent 1px);
+            background-size: 24px 24px;
+            background-position: -12px -12px;
+            /* Subtle texture for retro feel, kept very light so it doesn't overpower */
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: theme('colors.surface-container'); 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: theme('colors.outline-variant'); 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: theme('colors.outline'); 
+        }
+
+        /* Subtle Inner shadow for pressed button feel */
+        .btn-pressed:active {
+            box-shadow: inset 0 3px 5px rgba(75, 54, 33, 0.2);
+            transform: translateY(1px);
+        }
+
+        /* Ambient shadow for cards */
+        .ambient-shadow {
+            box-shadow: 0 10px 30px -5px rgba(75, 54, 33, 0.12);
+        }
+      </style>
+</head>
+<body class="flex h-screen overflow-hidden antialiased font-menu-item-description text-menu-item-description">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col fixed left-0 top-0 h-full z-40 p-md w-64 border-r border-outline-variant/20 bg-surface-container-low dark:bg-surface-dim shadow-sm">
+<!-- Brand / Header -->
+<div class="mb-xl flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden shrink-0">
+<img alt="Cafe Admin Profile" class="w-full h-full object-cover" data-alt="A close-up photograph of a beautifully crafted latte art rosetta pattern in a ceramic cup, sitting on a worn wooden table. The lighting is warm and inviting, typical of a cozy, high-end specialty café in the late morning. The overall color palette features rich browns, creamy whites, and warm earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlTiwIvOhvyYgfSqmv5C2uvJ9eHm-slFgSDQxm-GRsVfsVVCpYNByOUgvFdCjiJEQDUV3ba_0YU_8lsUjuF_jg3KoNVfiFYbnzcCt3Vo6kOl1pcDvIdNAF97rKAMwFPAL6w2wboY6V9Ht-d2WT2xya5QXax6XVP4iKC2z2cspK_d06D2bUUDiEspuPdphdSGedCFbDva_3YKTY9wcaynhvhulv6SGokjC8yaNCYf_AtYvr-bddaf5kiagwIcofXPvYHDNGeK1xDj0"/>
+</div>
+<div>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed">The Warm Roast</h1>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant text-xs">Main Street Branch</p>
+</div>
+</div>
+<!-- CTA -->
+<button class="mb-lg w-full py-sm px-md bg-primary-container text-on-primary-container rounded-xl font-bold font-menu-item-title text-menu-item-title hover:bg-surface-variant/50 transition-colors duration-200 btn-pressed flex items-center justify-center gap-sm shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+            New Quick Order
+        </button>
+<!-- Main Tabs -->
+<div class="flex-1 space-y-xs overflow-y-auto pr-2">
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200 font-menu-item-title text-menu-item-title group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">receipt_long</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200 font-menu-item-title text-menu-item-title group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">restaurant</span>
+<span>Kitchen</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200 font-menu-item-title text-menu-item-title group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200 font-menu-item-title text-menu-item-title group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">local_shipping</span>
+<span>Delivery</span>
+</a>
+<!-- ACTIVE TAB -->
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-primary-container bg-primary-container dark:bg-primary-fixed-dim dark:text-on-primary-fixed font-bold font-menu-item-title text-menu-item-title scale-95 transition-transform shadow-sm" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">table_restaurant</span>
+<span>Table Reservations</span>
+</a>
+</div>
+<!-- Footer Tabs -->
+<div class="mt-auto pt-md border-t border-outline-variant/20 space-y-xs">
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200 font-menu-item-title text-menu-item-title text-sm group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm rounded-xl text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-variant/30 hover:bg-surface-variant/50 transition-colors duration-200 font-menu-item-title text-menu-item-title text-sm group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[20px]">help</span>
+<span>Support</span>
+</a>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-1 flex flex-col md:ml-64 h-screen bg-surface-container-lowest/80 backdrop-blur-sm">
+<!-- TopAppBar (Mobile Only - typically, but keeping structural intent for responsiveness if needed, though strictly requested top app bar for web in some contexts, following logic: on web, full nav cluster if applicable. Here side nav is primary, so top app bar is secondary header) -->
+<header class="flex justify-between items-center w-full px-lg py-sm sticky top-0 z-50 backdrop-blur-md bg-surface/95 dark:bg-surface-dim/95 border-b border-outline-variant/20 md:hidden">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed font-bold">Admin Console</div>
+<div class="flex items-center gap-sm">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-variant/30">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-variant/30">
+<span class="material-symbols-outlined">storefront</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-primary-container ml-2">
+<img alt="Manager Avatar" class="w-full h-full object-cover" data-alt="A close-up photograph of a beautifully crafted latte art rosetta pattern in a ceramic cup, sitting on a worn wooden table. The lighting is warm and inviting, typical of a cozy, high-end specialty café in the late morning. The overall color palette features rich browns, creamy whites, and warm earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0Gt9YroKzjIKMVTrCX720DTJI_Fo3zM9odj9F5qn7J-RFy9mzdSWDb_53iKM90hijEUz9ZsPmhAz_KbspIb0Ganxw86nDwQ7RiiwB0yJ9g-Ev3mPeXzchpTYAoCgcREvgcVz9pj_vaYGiS8epL8H5AzBg6AAnkTUSQDQkSUFYh9MUnT_ruf8nTngFwpqEeWDqOoJ8vQCWFiMlcfwTcyG-NIReej4EegvIBEwSrWSo92bacN6uJ_uc5Ne0nOEb2DBdyJLpkAAWaJo"/>
+</div>
+</div>
+</header>
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto p-gutter md:p-lg">
+<div class="max-w-[1200px] mx-auto space-y-lg">
+<!-- Page Header & Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-md">
+<div>
+<h2 class="font-display-lg text-display-lg text-primary tracking-tight">Reservations</h2>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant mt-2">Manage seating and upcoming bookings for today.</p>
+</div>
+<div class="flex items-center gap-md">
+<div class="flex bg-surface-container-low rounded-lg p-1 border border-outline-variant/30 ambient-shadow">
+<button class="px-md py-sm rounded text-primary font-menu-item-title text-menu-item-title text-sm bg-surface-container-lowest shadow-sm">Floor Plan</button>
+<button class="px-md py-sm rounded text-on-surface-variant hover:text-primary font-menu-item-title text-menu-item-title text-sm transition-colors">List View</button>
+</div>
+<button class="py-sm px-lg bg-primary text-on-primary rounded-xl font-bold font-menu-item-title text-menu-item-title hover:bg-surface-tint transition-colors duration-200 btn-pressed flex items-center justify-center gap-xs shadow-md">
+<span class="material-symbols-outlined text-[20px]">edit_calendar</span>
+                            New Booking
+                        </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Floor Plan (Span 8) -->
+<div class="lg:col-span-8 space-y-gutter">
+<!-- Floor Plan Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-md border border-outline-variant/20 ambient-shadow relative overflow-hidden">
+<!-- Subtle decorative pattern background -->
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(45deg, theme('colors.secondary') 25%, transparent 25%, transparent 75%, theme('colors.secondary') 75%, theme('colors.secondary')), repeating-linear-gradient(45deg, theme('colors.secondary') 25%, theme('colors.surface-container-lowest') 25%, theme('colors.surface-container-lowest') 75%, theme('colors.secondary') 75%, theme('colors.secondary')); background-position: 0 0, 10px 10px; background-size: 20px 20px;"></div>
+<div class="flex justify-between items-center mb-md relative z-10">
+<h3 class="font-headline-md text-headline-md text-on-background">Main Floor</h3>
+<div class="flex items-center gap-sm">
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-surface-container-high border border-outline-variant"></div>
+<span class="text-xs font-label-caps text-label-caps text-on-surface-variant">Available</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-primary-container border border-primary/50"></div>
+<span class="text-xs font-label-caps text-label-caps text-on-surface-variant">Occupied</span>
+</div>
+<div class="flex items-center gap-xs">
+<div class="w-3 h-3 rounded-full bg-tertiary-container border border-tertiary/50"></div>
+<span class="text-xs font-label-caps text-label-caps text-on-surface-variant">Reserved</span>
+</div>
+</div>
+</div>
+<!-- Abstract Interactive Floor Plan -->
+<div class="relative w-full aspect-[4/3] bg-surface-container-low/50 rounded-xl border border-outline-variant/30 p-lg flex flex-wrap gap-lg justify-center items-center z-10">
+<!-- Table 1: Occupied -->
+<button class="group relative w-24 h-24 rounded-full bg-primary-container border-2 border-primary/30 flex flex-col items-center justify-center ambient-shadow hover:scale-105 transition-transform btn-pressed">
+<span class="font-headline-md text-headline-md text-on-primary-container">T1</span>
+<span class="text-xs text-on-primary-container/80 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">group</span> 2/2</span>
+<!-- Tooltip hover -->
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-surface text-on-surface px-3 py-1 rounded shadow-md text-xs whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none border border-outline-variant/20 z-20">
+                                        Seated: 14:30
+                                    </div>
+</button>
+<!-- Table 2: Available -->
+<button class="group relative w-24 h-24 rounded-full bg-surface-container-high border-2 border-outline-variant flex flex-col items-center justify-center ambient-shadow hover:border-primary hover:bg-surface-container transition-colors btn-pressed">
+<span class="font-headline-md text-headline-md text-on-surface">T2</span>
+<span class="text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">chair</span> 4</span>
+</button>
+<!-- Table 3: Reserved -->
+<button class="group relative w-32 h-20 rounded-xl bg-tertiary-container border-2 border-tertiary/30 flex flex-col items-center justify-center ambient-shadow hover:scale-105 transition-transform btn-pressed">
+<span class="font-headline-md text-headline-md text-on-tertiary-container">T3</span>
+<span class="text-xs text-on-tertiary-container/80 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 18:00</span>
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-surface text-on-surface px-3 py-1 rounded shadow-md text-xs whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none border border-outline-variant/20 z-20">
+                                        Smith Party (4)
+                                    </div>
+</button>
+<!-- Window Seating Area -->
+<div class="w-full flex justify-between px-xl mt-auto pt-lg border-t-2 border-dashed border-outline-variant/40">
+<!-- Table 4: Available -->
+<button class="group relative w-16 h-16 rounded bg-surface-container-high border-2 border-outline-variant flex flex-col items-center justify-center ambient-shadow hover:border-primary hover:bg-surface-container transition-colors btn-pressed">
+<span class="font-menu-item-title text-menu-item-title text-on-surface">W1</span>
+</button>
+<!-- Table 5: Occupied -->
+<button class="group relative w-16 h-16 rounded bg-primary-container border-2 border-primary/30 flex flex-col items-center justify-center ambient-shadow hover:scale-105 transition-transform btn-pressed">
+<span class="font-menu-item-title text-menu-item-title text-on-primary-container">W2</span>
+</button>
+<!-- Table 6: Available -->
+<button class="group relative w-16 h-16 rounded bg-surface-container-high border-2 border-outline-variant flex flex-col items-center justify-center ambient-shadow hover:border-primary hover:bg-surface-container transition-colors btn-pressed">
+<span class="font-menu-item-title text-menu-item-title text-on-surface">W3</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Calendar & Upcoming (Span 4) -->
+<div class="lg:col-span-4 space-y-gutter flex flex-col">
+<!-- Mini Calendar Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-md border border-outline-variant/20 ambient-shadow">
+<div class="flex justify-between items-center mb-sm border-b border-outline-variant/20 pb-sm">
+<h3 class="font-headline-md text-headline-md text-on-background">October 2023</h3>
+<div class="flex gap-2">
+<button class="p-1 rounded hover:bg-surface-variant/50 text-on-surface-variant"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-1 rounded hover:bg-surface-variant/50 text-on-surface-variant"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-sm mb-2">
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">Su</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">Mo</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">Tu</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">We</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">Th</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">Fr</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant/60">Sa</div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center font-menu-item-description">
+<!-- Dummy dates for visual structure -->
+<div class="p-2 text-on-surface-variant/40">1</div><div class="p-2 text-on-surface-variant/40">2</div><div class="p-2 text-on-surface-variant/40">3</div>
+<div class="p-2 hover:bg-surface-container rounded cursor-pointer">4</div>
+<div class="p-2 hover:bg-surface-container rounded cursor-pointer">5</div>
+<div class="p-2 hover:bg-surface-container rounded cursor-pointer">6</div>
+<div class="p-2 bg-primary text-on-primary rounded-full font-bold shadow-sm">7</div> <!-- Active -->
+<div class="p-2 hover:bg-surface-container rounded cursor-pointer">8</div>
+<div class="p-2 hover:bg-surface-container rounded cursor-pointer relative">9<div class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-tertiary rounded-full"></div></div>
+<!-- ... truncated for brevity, enough to show structure ... -->
+</div>
+</div>
+<!-- Upcoming Reservations List -->
+<div class="bg-surface-container-lowest rounded-2xl p-md border border-outline-variant/20 ambient-shadow flex-1 flex flex-col">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-headline-md text-headline-md text-on-background">Upcoming</h3>
+<span class="px-2 py-1 bg-tertiary-container/30 text-tertiary rounded font-label-caps text-label-caps">3 Today</span>
+</div>
+<div class="space-y-sm flex-1 overflow-y-auto pr-1">
+<!-- List Item 1 -->
+<div class="p-sm rounded-xl border border-outline-variant/30 hover:border-primary/50 transition-colors cursor-pointer bg-surface hover:bg-surface-container-low group">
+<div class="flex justify-between items-start mb-1">
+<p class="font-menu-item-title text-menu-item-title text-on-surface text-base">Smith, J.</p>
+<span class="font-price-tag text-price-tag text-primary">18:00</span>
+</div>
+<div class="flex items-center gap-4 text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">group</span> 4 guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">chair</span> T3</span>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="p-sm rounded-xl border border-outline-variant/30 hover:border-primary/50 transition-colors cursor-pointer bg-surface hover:bg-surface-container-low group">
+<div class="flex justify-between items-start mb-1">
+<p class="font-menu-item-title text-menu-item-title text-on-surface text-base">Alvarez, M.</p>
+<span class="font-price-tag text-price-tag text-primary">19:15</span>
+</div>
+<div class="flex items-center gap-4 text-xs text-on-surface-variant mb-2">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">group</span> 2 guests</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">chair</span> W1</span>
+</div>
+<!-- Tag example -->
+<span class="px-2 py-0.5 bg-secondary-fixed text-on-secondary-fixed rounded-full font-label-caps text-label-caps text-[10px]">Birthday</span>
+</div>
+<!-- List Item 3 -->
+<div class="p-sm rounded-xl border border-outline-variant/30 hover:border-primary/50 transition-colors cursor-pointer bg-surface hover:bg-surface-container-low group">
+<div class="flex justify-between items-start mb-1">
+<p class="font-menu-item-title text-menu-item-title text-on-surface text-base">Davis Party</p>
+<span class="font-price-tag text-price-tag text-primary">20:30</span>
+</div>
+<div class="flex items-center gap-4 text-xs text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">group</span> 6 guests</span>
+<span class="flex items-center gap-1 text-tertiary"><span class="material-symbols-outlined text-[14px]">info</span> Unassigned</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-md py-2 border border-outline text-on-surface-variant rounded-lg font-menu-item-title text-menu-item-title text-sm hover:bg-surface-variant/30 transition-colors">
+                                View All Reservations
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

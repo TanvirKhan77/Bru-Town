@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu - Mains &amp; Breakfast</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=Literata:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1d1d03",
+                        "tertiary": "#25686a",
+                        "on-primary-fixed": "#2f1500",
+                        "on-tertiary-fixed": "#002021",
+                        "inverse-on-surface": "#f5f3c7",
+                        "surface-variant": "#e6e5b9",
+                        "secondary-fixed": "#fedcbe",
+                        "inverse-primary": "#ffb77d",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#92d2d3",
+                        "secondary": "#725a42",
+                        "secondary-fixed-dim": "#e1c1a4",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#554336",
+                        "primary-container": "#f28c28",
+                        "surface-bright": "#fefccf",
+                        "surface-container-highest": "#e6e5b9",
+                        "outline-variant": "#dbc2b0",
+                        "on-error-container": "#93000a",
+                        "surface": "#fefccf",
+                        "primary-fixed-dim": "#ffb77d",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#71b0b2",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#004244",
+                        "primary-fixed": "#ffdcc3",
+                        "on-secondary-fixed": "#291806",
+                        "on-surface": "#1d1d03",
+                        "inverse-surface": "#323214",
+                        "surface-container-high": "#eceabe",
+                        "background": "#fefccf",
+                        "tertiary-fixed": "#aeeef0",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#796048",
+                        "on-primary-container": "#5d2f00",
+                        "surface-tint": "#914d00",
+                        "outline": "#887364",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#6e3900",
+                        "surface-container": "#f2f0c4",
+                        "secondary-container": "#fedcbe",
+                        "primary": "#914d00",
+                        "surface-container-low": "#f8f6c9",
+                        "surface-dim": "#dedcb1",
+                        "on-tertiary-fixed-variant": "#004f51",
+                        "on-secondary-fixed-variant": "#59422c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "md": "24px",
+                        "container-max": "1200px",
+                        "lg": "48px",
+                        "xl": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Bricolage Grotesque"],
+                        "headline-lg-mobile": ["Bricolage Grotesque"],
+                        "price-tag": ["Bricolage Grotesque"],
+                        "headline-lg": ["Bricolage Grotesque"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "menu-item-title": ["Literata"],
+                        "headline-md": ["Bricolage Grotesque"],
+                        "menu-item-description": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "price-tag": ["16px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "menu-item-title": ["18px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "menu-item-description": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- Top Navigation (Hidden on Mobile) -->
+<nav class="hidden md:flex justify-between items-center px-gutter py-md w-full max-w-container-max mx-auto bg-surface shadow-sm sticky top-0 z-50">
+<div class="font-display-lg text-headline-md text-primary">
+            BruTown &amp; Nervosa
+        </div>
+<div class="flex gap-md">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Menu</a>
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">Locations</a>
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">About</a>
+<a class="text-secondary font-medium hover:text-primary-container transition-colors duration-200" href="#">Catering</a>
+</div>
+<div>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps px-4 py-2 rounded-full hover:bg-primary-container transition-colors">
+                Order Online
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter py-lg pb-xl">
+<!-- Header -->
+<header class="mb-xl text-center md:text-left border-b border-outline/20 pb-md">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-background mb-xs">Plates &amp; Pairings</h1>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">Hearty mains, all-day breakfasts, and perfectly matched sides.</p>
+</header>
+<!-- Menu Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-xl gap-y-xl">
+<!-- Category: Burgers -->
+<section class="space-y-lg">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-container border-b-2 border-primary-container inline-block pb-1 mb-md">Burgers</h2>
+<div class="flex flex-col gap-md">
+<!-- Item 1 -->
+<article class="flex justify-between items-start border-b border-outline/20 pb-sm">
+<div class="pr-md">
+<h3 class="font-menu-item-title text-menu-item-title text-on-background mb-xs">BruTown's Signature</h3>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">Ground beef mixed in perfect ratio, fused in wasabi sauce. Comes with lettuce, tomatoes &amp; sliced onions on a soft, freshly baked sesame seed bun. Potato wedges, garlic mayo &amp; extra wasabi on the side.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                            + 490
+                        </div>
+</article>
+<!-- Item 2 -->
+<article class="flex justify-between items-start border-b border-outline/20 pb-sm">
+<div class="pr-md">
+<h3 class="font-menu-item-title text-menu-item-title text-on-background mb-xs">BruTown's Classique 2.0</h3>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">Chunky ground beef patty in a freshly baked bun with beef bacon, cheese, fried egg, onions, tomato, lettuce. Home cut fries on the side.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                            + 690
+                        </div>
+</article>
+<!-- Item 3 -->
+<article class="flex justify-between items-start border-b border-outline/20 pb-sm">
+<div class="pr-md">
+<h3 class="font-menu-item-title text-menu-item-title text-on-background mb-xs">Grilled Chicken</h3>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">Juicy piece of chicken, flame grilled to perfection. Comes on a soft, freshly baked sesame seed bun with cheese, crisp lettuce, onions &amp; fries on the side.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                            + 350
+                        </div>
+</article>
+</div>
+</section>
+<!-- Category: Classic Mains -->
+<section class="space-y-lg">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-container border-b-2 border-primary-container inline-block pb-1 mb-md">Classic Mains</h2>
+<div class="flex flex-col gap-md">
+<!-- Item 1 -->
+<article class="flex justify-between items-start border-b border-outline/20 pb-sm">
+<div class="pr-md">
+<h3 class="font-menu-item-title text-menu-item-title text-on-background mb-xs">Soy Ginger Beef</h3>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">Succulent piece of beef tenderloin in soy sauce with julienne cut ginger &amp; carrots. Garnished with sesame seed &amp; served with fried rice.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                            + 490
+                        </div>
+</article>
+<!-- Item 2 -->
+<article class="flex justify-between items-start border-b border-outline/20 pb-sm">
+<div class="pr-md">
+<h3 class="font-menu-item-title text-menu-item-title text-on-background mb-xs">Grilled Chicken</h3>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">Italian style with sautéed vegetables with mashed potatoes or fried rice.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                            + 480
+                        </div>
+</article>
+<!-- Item 3 -->
+<article class="flex justify-between items-start border-b border-outline/20 pb-sm">
+<div class="pr-md">
+<h3 class="font-menu-item-title text-menu-item-title text-on-background mb-xs">Shepherd's Pie</h3>
+<p class="font-menu-item-description text-menu-item-description text-on-surface-variant">With minced beef, layered with cheese &amp; mashed potatoes.</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap mt-1">
+                            + 500
+                        </div>
+</article>
+</div>
+</section>
+<!-- Category: Add-ons & Sides -->
+<section class="space-y-lg md:col-span-1">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-container border-b-2 border-primary-container inline-block pb-1 mb-md">Add-ons</h2>
+<div class="grid grid-cols-1 gap-md bg-surface-container rounded-xl p-md shadow-[0_4px_15px_-5px_rgba(75,54,33,0.05)]">
+<article class="flex justify-between items-center border-b border-outline/10 pb-2">
+<h3 class="font-menu-item-title text-[16px] text-on-background">Fried Rice</h3>
+<div class="font-price-tag text-price-tag text-secondary whitespace-nowrap">+ 150</div>
+</article>
+<article class="flex justify-between items-center border-b border-outline/10 pb-2">
+<h3 class="font-menu-item-title text-[16px] text-on-background">Garlic Rice</h3>
+<div class="font-price-tag text-price-tag text-secondary whitespace-nowrap">+ 150</div>
+</article>
+<article class="flex justify-between items-center border-b border-outline/10 pb-2">
+<h3 class="font-menu-item-title text-[16px] text-on-background">Lemon Rice</h3>
+<div class="font-price-tag text-price-tag text-secondary whitespace-nowrap">+ 150</div>
+</article>
+<article class="flex justify-between items-center">
+<h3 class="font-menu-item-title text-[16px] text-on-background">Sautéed Vegetable</h3>
+<div class="font-price-tag text-price-tag text-secondary whitespace-nowrap">+ 150</div>
+</article>
+</div>
+</section>
+<!-- Category: Value Combos -->
+<section class="space-y-lg md:col-span-1">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary-container border-b-2 border-primary-container inline-block pb-1 mb-md">Value Combos</h2>
+<div class="bg-secondary-container rounded-xl p-md border border-secondary/20 relative overflow-hidden shadow-[0_10px_30px_-5px_rgba(75,54,33,0.12)]">
+<!-- Decorative subtle pattern hint -->
+<div class="absolute top-0 right-0 w-32 h-32 opacity-10 bg-[radial-gradient(circle,rgba(114,90,66,1)_1px,transparent_1px)] bg-[size:10px_10px]"></div>
+<div class="relative z-10 flex flex-col gap-sm">
+<article class="flex justify-between items-start">
+<div>
+<h3 class="font-menu-item-title text-menu-item-title text-on-secondary-container">The Morning Routine</h3>
+<p class="font-menu-item-description text-[13px] text-on-surface-variant mt-1">Any Breakfast Item + House Drip Coffee or Tea</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap font-bold">
+                                + $18
+                            </div>
+</article>
+<div class="w-full h-px bg-secondary/20 my-2"></div>
+<article class="flex justify-between items-start">
+<div>
+<h3 class="font-menu-item-title text-menu-item-title text-on-secondary-container">Lunch Break Special</h3>
+<p class="font-menu-item-description text-[13px] text-on-surface-variant mt-1">Any Main + Side Salad + Iced Lemonade</p>
+</div>
+<div class="font-price-tag text-price-tag text-primary whitespace-nowrap font-bold">
+                                + $22
+                            </div>
+</article>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden bg-surface-container shadow-lg rounded-t-xl pb-6">
+<a class="flex flex-col items-center justify-center text-secondary hover:bg-surface-variant rounded-lg p-2 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 transition-all" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-caps text-label-caps mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:bg-surface-variant rounded-lg p-2 transition-all" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-caps text-label-caps mt-1">Favorites</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:bg-surface-variant rounded-lg p-2 transition-all" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-caps text-label-caps mt-1">Cart</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-xl px-gutter flex flex-col items-center gap-base text-center max-w-container-max mx-auto border-t border-secondary/20 bg-surface md:pb-xl pb-24">
+<div class="w-full flex flex-col md:flex-row justify-between items-center gap-lg">
+<div class="flex flex-col items-center md:items-start text-on-surface-variant">
+<p class="font-menu-item-description text-menu-item-description mb-2">V.A.T. and S.D. included. Only 5% Service Charge Applicable.</p>
+<div class="flex gap-4">
+<a class="font-menu-item-description text-menu-item-description text-secondary hover:text-primary underline transition-all" href="#">Privacy Policy</a>
+<a class="font-menu-item-description text-menu-item-description text-secondary hover:text-primary underline transition-all" href="#">Contact Us</a>
+<a class="font-menu-item-description text-menu-item-description text-secondary hover:text-primary underline transition-all" href="#">Nutrition Info</a>
+</div>
+<p class="font-menu-item-description text-menu-item-description text-secondary mt-4">© 2024 BruTown Hospitality Group. Prices include VAT.</p>
+</div>
+<div class="flex items-center gap-md">
+<!-- QR Code Placeholder -->
+<div class="w-16 h-16 bg-surface-container border border-outline/30 rounded flex items-center justify-center p-1">
+<div class="w-full h-full bg-[repeating-linear-gradient(45deg,transparent,transparent_2px,#725a42_2px,#725a42_4px)] opacity-30"></div>
+</div>
+<!-- Logo -->
+<img alt="BruTown Cafe" class="w-16 h-16 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoK3L4alcS_EPaDh9oYZqvO2SHhbySLY06rtMWoWyeStmKWsSmHWhqY3x7i2enV8q6B6rSiwi42OzXetuMKa0b_Q4uM3XSq36bV3i01eyXhS2nsUF1ZSfA3X_1AqtZv64P4su04DUJuNCa3kuTl7yWLhXh95CgM0piK3QFl8LG6hf4L4dDfzfA6ZQHZ99D_mfkiLmfazK7FWMRI-BUtwOkWWzsRjjd7Txenm1P57-Rh3W1z03Rf3mnJlCm2Nvnv9zvVQne1jHUAvQ"/>
+</div>
+</div>
+</footer>
+</body></html>
