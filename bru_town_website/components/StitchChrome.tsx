@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { stitchMenuPages } from "@/lib/stitch-menu";
 import { useAuth } from "@/lib/auth-context";
 import { useCart } from "@/lib/cart-context";
 
@@ -82,9 +81,12 @@ export function TopNav({ active = "menu" }: { active?: ChromeActive }) {
     : { href: "/auth", label: "Sign In", key: "auth" as const };
   const navItems = [
     { href: "/", label: "Home", key: "home" as const },
-    { href: `/menu/${stitchMenuPages[0].slug}`, label: "Menu", key: "menu" as const },
+    { href: "/about", label: "About", key: "about" as const },
+    { href: "/menu", label: "Menu", key: "menu" as const },
     { href: "/reservation", label: "Reserve", key: "reservation" as const },
-    { href: "/about", label: "Story", key: "about" as const },
+    { href: "/gallery", label: "Gallery", key: "gallery" as const },
+    { href: "/nervosa", label: "Nervosa", key: "nervosa" as const },
+    { href: "/event", label: "Events", key: "event" as const },
     accountLink
   ];
 
@@ -153,7 +155,7 @@ function navClass(active: boolean) {
 export function MobileNav({ active = "home" }: { active?: ChromeActive }) {
   const items = [
     { href: "/", icon: "home", label: "Home", key: "home" },
-    { href: `/menu/${stitchMenuPages[0].slug}`, icon: "menu_book", label: "Menu", key: "menu" },
+    { href: "/menu", icon: "menu_book", label: "Menu", key: "menu" },
     { href: "/reservation", icon: "event_seat", label: "Reserve", key: "reservation" },
     { href: "/order", icon: "shopping_bag", label: "Cart", key: "order" }
   ];
@@ -252,7 +254,7 @@ export function Footer() {
 
         <div className="flex flex-col gap-sm md:items-end">
           <div className="flex flex-wrap gap-sm md:justify-end">
-            <Link className="rounded-full border border-white/10 px-sm py-2 font-label-caps text-label-caps uppercase text-cafe-cream/80 transition-colors hover:border-cafe-gold hover:text-cafe-gold" href={`/menu/${stitchMenuPages[0].slug}`}>
+            <Link className="rounded-full border border-white/10 px-sm py-2 font-label-caps text-label-caps uppercase text-cafe-cream/80 transition-colors hover:border-cafe-gold hover:text-cafe-gold" href="/menu">
               Menu
             </Link>
             <Link className="rounded-full border border-white/10 px-sm py-2 font-label-caps text-label-caps uppercase text-cafe-cream/80 transition-colors hover:border-cafe-gold hover:text-cafe-gold" href="/reservation">

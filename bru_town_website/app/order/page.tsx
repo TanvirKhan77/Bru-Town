@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useState } from "react";
 import Link from "next/link";
 import { Footer, MobileNav, PageHero, TopNav } from "@/components/StitchChrome";
 import { createOrder, createReservation, getWebsiteUser } from "@/lib/firestore";
-import { findItemSlug, stitchMenuPages } from "@/lib/stitch-menu";
+import { findItemSlug } from "@/lib/stitch-menu";
 import { useAuth } from "@/lib/auth-context";
 import { useCart } from "@/lib/cart-context";
 import { ExtraItem, PaymentMethod } from "@/types";
@@ -117,7 +117,7 @@ export default function OrderPage() {
           { value: paymentMethod === "cash" ? "Cash" : "Bank", label: "Payment" }
         ]}
         actions={
-          <Link className="bru-button-primary" href={`/menu/${stitchMenuPages[0].slug}`}>
+          <Link className="bru-button-primary" href="/menu">
             <span className="material-symbols-outlined text-[18px]">menu_book</span>
             Add More Items
           </Link>
@@ -144,7 +144,7 @@ export default function OrderPage() {
                   Pick something from the board and it will land here for checkout.
                 </p>
               </div>
-              <Link className="bru-button-primary mx-auto" href={`/menu/${stitchMenuPages[0].slug}`}>
+              <Link className="bru-button-primary mx-auto" href="/menu">
                 <span className="material-symbols-outlined text-[18px]">restaurant_menu</span>
                 Browse Menu
               </Link>

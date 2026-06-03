@@ -123,6 +123,129 @@ body {
   .bru-status-pill {
     @apply inline-flex items-center rounded-full px-3 py-1 font-label-caps text-[11px] uppercase leading-none;
   }
+
+  .bru-menu-page::before {
+    display: none;
+  }
+
+  .bru-menu-stage {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 84% 9%, rgba(247, 165, 30, 0.35), transparent 28%),
+      linear-gradient(115deg, #535c47 0%, #535c47 61%, #f3ad16 61%, #f3ad16 100%);
+  }
+
+  .bru-menu-stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.16;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg width='760' height='520' viewBox='0 0 760 520' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%231f1711' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='.9'%3E%3Cpath d='M42 116c58-28 143-32 198-8 28 12 38 33 19 48-31 25-145 16-188-15-20-14-15-23 7-30'/%3E%3Cpath d='M82 214c38-34 98-43 146-23 23 10 40 27 45 50 8 39-17 82-54 95-48 17-102-8-116-50-9-28 2-57 31-78'/%3E%3Cpath d='M416 92c70-29 174-18 222 31 32 34 20 75-28 93-56 21-145 2-186-40-26-28-28-59-8-84'/%3E%3Cpath d='M472 263c34-25 93-31 139-12 37 15 56 46 45 75-15 41-83 60-139 38-44-17-65-55-45-101'/%3E%3Cpath d='M80 408c82-35 186-41 279-14 42 12 68 30 72 50'/%3E%3Cpath d='M520 430c36-25 103-31 161-12'/%3E%3Cpath d='M124 143l-64 42M159 155l-69 58M196 160l-72 76M532 118l-78 72M572 130l-82 84M608 148l-70 82'/%3E%3Cpath d='M292 112c-12-60 20-90 64-74 44 16 42 82-3 104'/%3E%3Cpath d='M331 38c17 31 22 65 13 101'/%3E%3Cpath d='M652 260c30 6 54 30 61 59 10 39-10 76-49 92'/%3E%3C/g%3E%3Cg fill='%231f1711' opacity='.7'%3E%3Ccircle cx='51' cy='48' r='2'/%3E%3Ccircle cx='705' cy='78' r='2'/%3E%3Ccircle cx='333' cy='209' r='1.6'/%3E%3Ccircle cx='402' cy='476' r='2.2'/%3E%3Ccircle cx='692' cy='355' r='1.8'/%3E%3C/g%3E%3C/svg%3E");
+    background-position: center top;
+    background-repeat: repeat;
+    background-size: 760px 520px;
+  }
+
+  .bru-menu-stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.24;
+    background-image:
+      radial-gradient(circle at 12px 18px, rgba(31, 23, 17, 0.32) 1.2px, transparent 1.3px),
+      radial-gradient(circle at 70px 42px, rgba(31, 23, 17, 0.22) 1px, transparent 1.2px),
+      radial-gradient(circle at 118px 96px, rgba(255, 247, 214, 0.18) 1.4px, transparent 1.5px);
+    background-size: 128px 112px;
+  }
+
+  .bru-menu-stage > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .bru-menu-hero {
+    background:
+      linear-gradient(115deg, rgba(83, 92, 71, 0.96) 0%, rgba(83, 92, 71, 0.96) 59%, rgba(240, 170, 20, 0.97) 59%, rgba(240, 170, 20, 0.97) 100%);
+    box-shadow: 0 18px 42px -34px rgba(31, 23, 17, 0.95);
+    min-height: 0;
+  }
+
+  .bru-menu-section {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 26px 70px -42px rgba(31, 23, 17, 0.82);
+  }
+
+  .bru-menu-section > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .bru-menu-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.16;
+    background-image:
+      linear-gradient(110deg, transparent 0 15%, currentColor 15.2%, transparent 15.8% 100%),
+      linear-gradient(8deg, transparent 0 48%, currentColor 48.2%, transparent 48.8% 100%),
+      repeating-linear-gradient(92deg, transparent 0 31px, currentColor 32px, transparent 33px 88px);
+    background-size: 360px 260px, 420px 310px, 190px 190px;
+  }
+
+  .bru-menu-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.22;
+    background-image:
+      radial-gradient(circle at 11px 17px, currentColor 1px, transparent 1.2px),
+      radial-gradient(circle at 72px 49px, currentColor 1px, transparent 1.2px);
+    background-size: 92px 84px;
+  }
+
+  .bru-menu-section > header {
+    border-color: rgba(242, 140, 40, 0.84);
+  }
+
+  .bru-menu-section-olive {
+    border: 1px solid rgba(242, 140, 40, 0.5);
+    background: rgba(83, 92, 71, 0.94);
+    color: #fff7d6;
+  }
+
+  .bru-menu-section-sun {
+    border: 1px solid rgba(31, 23, 17, 0.18);
+    background: rgba(240, 170, 20, 0.96);
+    color: #1f1711;
+  }
+
+  .bru-menu-empty,
+  .bru-menu-modal-art {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bru-menu-empty::before,
+  .bru-menu-modal-art::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.16;
+    background-image:
+      repeating-linear-gradient(30deg, transparent 0 26px, currentColor 27px, transparent 28px 82px),
+      radial-gradient(circle at 18px 22px, currentColor 1px, transparent 1.2px);
+    background-size: 240px 180px, 76px 68px;
+  }
 }
 
 /* ── Custom Scrollbar ── */

@@ -1,26 +1,25 @@
 import Link from "next/link";
 import { Footer, MobileNav, TopNav, logoUrl } from "@/components/StitchChrome";
-import { stitchMenuPages } from "@/lib/stitch-menu";
 
 const featuredTiles = [
   {
     title: "Bites & Bowls",
     text: "Calamari, garlic mushrooms, soups, salads, and the cafe plates people keep coming back for.",
-    href: `/menu/${stitchMenuPages[0].slug}`,
+    href: "/menu",
     image: "/images/signature-burger.jpg",
     icon: "restaurant"
   },
   {
     title: "Coffee & Chilled",
     text: "Espresso, iced coffee, shakes, frappes, and mocktails with room for extra shots.",
-    href: "/menu/beverages",
+    href: "/menu",
     image: "/images/iced-coffee.jpg",
     icon: "local_cafe"
   },
   {
     title: "Nervosa Breakfast",
     text: "Retro-bright breakfast plates, sandwiches, and the easy morning ritual.",
-    href: "/menu/plates-pairings",
+    href: "/menu",
     image: "/images/waffle.jpg",
     icon: "wb_sunny"
   }
@@ -71,7 +70,7 @@ export default function HomePage() {
               </p>
 
               <div className="mt-lg flex flex-wrap gap-sm">
-                <Link className="bru-button-primary" href={`/menu/${stitchMenuPages[0].slug}`}>
+                <Link className="bru-button-primary" href="/menu">
                   <span className="material-symbols-outlined text-[18px]">menu_book</span>
                   View Menu
                 </Link>
@@ -134,7 +133,7 @@ export default function HomePage() {
                   Pick your kind of BruTown
                 </h2>
               </div>
-              <Link className="bru-button-secondary w-fit" href={`/menu/${stitchMenuPages[0].slug}`}>
+              <Link className="bru-button-secondary w-fit" href="/menu">
                 Explore all categories
                 <span className="material-symbols-outlined text-[18px]">arrow_forward</span>
               </Link>

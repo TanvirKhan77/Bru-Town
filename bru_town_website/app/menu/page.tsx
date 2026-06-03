@@ -1,6 +1,5 @@
-import { StitchMenuPageView } from "@/components/StitchMenuPageView";
-import { stitchMenuPages } from "@/lib/stitch-menu";
+import { MenuPage } from "@/components/menu/MenuPage";
 
 export default function MenuIndexPage() {
-  return <StitchMenuPageView page={stitchMenuPages[0]} />;
+  return <MenuPage />;
 }
