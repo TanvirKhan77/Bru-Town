@@ -14,14 +14,14 @@ const featuredTiles = [
     title: "Coffee & Chilled",
     text: "Espresso, iced coffee, shakes, frappes, and mocktails with room for extra shots.",
     image: "/images/iced-coffee.jpg",
-    images: ["/images/iced-coffee.jpg", "/images/mocktail.jpg"],
+    images: ["/images/iced-coffee.jpg", "/images/pastries.jpg"],
     icon: "local_cafe"
   },
   {
     title: "Nervosa Breakfast",
     text: "Retro-bright breakfast plates, sandwiches, and the easy morning ritual.",
     image: "/images/waffle.jpg",
-    images: ["/images/waffle.jpg"],
+    images: ["/images/waffle.jpg", "/images/starter.jpg" , "/images/mocktail.jpg"],
     icon: "wb_sunny"
   }
 ];
