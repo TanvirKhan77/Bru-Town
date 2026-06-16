@@ -1,0 +1,16 @@
+[debug] [2026-06-14T17:47:09.508Z] ----------------------------------------------------------------------
+[debug] [2026-06-14T17:47:09.511Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Tanvir Ahmed Khan\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2026-06-14T17:47:09.511Z] CLI Version:   15.18.0
+[debug] [2026-06-14T17:47:09.511Z] Platform:      win32
+[debug] [2026-06-14T17:47:09.511Z] Node Version:  v24.13.0
+[debug] [2026-06-14T17:47:09.512Z] Time:          Sun Jun 14 2026 23:47:09 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-06-14T17:47:09.512Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-14T17:47:09.516Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] Already logged in as egoncastle3d@gmail.com
+[debug] [2026-06-14T17:47:19.567Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\Tanvir Ahmed Khan\AppData\Roaming\npm\node_modules\firebase-tools\lib\utils.js:309:49)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+[error] 
+[error] Error: An unexpected error has occurred.

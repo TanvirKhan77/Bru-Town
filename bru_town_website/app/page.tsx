@@ -1,26 +1,27 @@
 import Link from "next/link";
+import { FeaturedBoardGallery } from "@/components/FeaturedBoardGallery";
 import { Footer, MobileNav, TopNav, logoUrl } from "@/components/StitchChrome";
 
 const featuredTiles = [
   {
     title: "Bites & Bowls",
     text: "Calamari, garlic mushrooms, soups, salads, and the cafe plates people keep coming back for.",
-    href: "/menu",
     image: "/images/signature-burger.jpg",
+    images: ["/images/hot-latte.jpg", "/images/signature-burger.jpg"],
     icon: "restaurant"
   },
   {
     title: "Coffee & Chilled",
     text: "Espresso, iced coffee, shakes, frappes, and mocktails with room for extra shots.",
-    href: "/menu",
     image: "/images/iced-coffee.jpg",
+    images: ["/images/iced-coffee.jpg", "/images/mocktail.jpg"],
     icon: "local_cafe"
   },
   {
     title: "Nervosa Breakfast",
     text: "Retro-bright breakfast plates, sandwiches, and the easy morning ritual.",
-    href: "/menu",
     image: "/images/waffle.jpg",
+    images: ["/images/waffle.jpg"],
     icon: "wb_sunny"
   }
 ];
@@ -91,7 +92,16 @@ export default function HomePage() {
             </div>
 
             <div className="grid gap-sm sm:grid-cols-[0.78fr_1fr] md:pl-md">
-              <div className="flex flex-col gap-sm sm:pt-xl">
+              <div className="flex flex-col gap-sm sm">
+                {/* <div className="overflow-hidden rounded-xl border border-white/20 bg-white/10 p-2 shadow-[0_24px_60px_-34px_rgba(0,0,0,0.9)] backdrop-blur">
+                  <img alt="BruTown logo" className="aspect-square w-full rounded-lg bg-cafe-gold object-contain p-md" src={logoUrl} />
+                </div>
+                <div className="bru-panel-dark p-md">
+                  <p className="font-label-caps text-label-caps uppercase text-cafe-gold">Today feels like</p>
+                  <p className="mt-xs font-menu-item-title text-menu-item-title text-white">Coffee first, comfort food next.</p>
+                </div> */}
+              </div>
+              <div className="grid gap-sm">
                 <div className="overflow-hidden rounded-xl border border-white/20 bg-white/10 p-2 shadow-[0_24px_60px_-34px_rgba(0,0,0,0.9)] backdrop-blur">
                   <img alt="BruTown logo" className="aspect-square w-full rounded-lg bg-cafe-gold object-contain p-md" src={logoUrl} />
                 </div>
@@ -99,15 +109,13 @@ export default function HomePage() {
                   <p className="font-label-caps text-label-caps uppercase text-cafe-gold">Today feels like</p>
                   <p className="mt-xs font-menu-item-title text-menu-item-title text-white">Coffee first, comfort food next.</p>
                 </div>
-              </div>
-              <div className="grid gap-sm">
-                <div className="overflow-hidden rounded-xl border border-white/20 bg-white/10 p-2 shadow-[0_24px_70px_-34px_rgba(0,0,0,0.9)] backdrop-blur">
+                {/* <div className="overflow-hidden rounded-xl border border-white/20 bg-white/10 p-2 shadow-[0_24px_70px_-34px_rgba(0,0,0,0.9)] backdrop-blur">
                   <img alt="BruTown menu board" className="aspect-[4/3] w-full rounded-lg object-cover object-left-top" src="/images/signature-burger.jpg" />
                 </div>
                 <div className="grid grid-cols-2 gap-sm">
                   <img alt="Coffee menu board" className="aspect-square rounded-xl border border-white/20 object-cover object-top shadow-[0_18px_38px_-30px_rgba(0,0,0,0.8)]" src="/images/iced-coffee.jpg" />
                   <img alt="Nervosa breakfast menu board" className="aspect-square rounded-xl border border-white/20 object-cover object-top shadow-[0_18px_38px_-30px_rgba(0,0,0,0.8)]" src="/images/waffle.jpg" />
-                </div>
+                </div> */}
               </div>
             </div>
           </div>
@@ -139,32 +147,7 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <div className="grid gap-md md:grid-cols-3">
-              {featuredTiles.map((tile) => (
-                <Link
-                  className="group overflow-hidden rounded-xl border border-outline-variant/50 bg-cafe-paper transition-all duration-300 hover:-translate-y-1 hover:border-cafe-teal/40 hover:shadow-[0_24px_60px_-38px_rgba(31,23,17,0.65)]"
-                  href={tile.href}
-                  key={tile.title}
-                >
-                  <div className="relative aspect-[4/3] overflow-hidden">
-                    <img alt={tile.title} className="h-full w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-105" src={tile.image} />
-                    <div className="absolute left-sm top-sm flex h-10 w-10 items-center justify-center rounded-full bg-cafe-cream text-primary shadow-[0_12px_24px_-18px_rgba(31,23,17,0.8)]">
-                      <span className="material-symbols-outlined text-[22px]" style={{ fontVariationSettings: "'FILL' 1" }}>
-                        {tile.icon}
-                      </span>
-                    </div>
-                  </div>
-                  <div className="p-md">
-                    <h3 className="font-headline-md text-headline-md text-cafe-ink">{tile.title}</h3>
-                    <p className="mt-xs font-menu-item-description text-menu-item-description leading-6 text-on-surface-variant">{tile.text}</p>
-                    <span className="mt-md inline-flex items-center gap-1 font-label-caps text-label-caps uppercase text-primary">
-                      Open board
-                      <span className="material-symbols-outlined text-[16px]">arrow_forward</span>
-                    </span>
-                  </div>
-                </Link>
-              ))}
-            </div>
+            <FeaturedBoardGallery tiles={featuredTiles} />
           </div>
         </section>
 
