@@ -8,7 +8,7 @@ import { useCart } from "@/lib/cart-context";
 const logoUrl =
   "https://lh3.googleusercontent.com/aida-public/AB6AXuBoK3L4alcS_EPaDh9oYZqvO2SHhbySLY06rtMWoWyeStmKWsSmHWhqY3x7i2enV8q6B6rSiwi42OzXetuMKa0b_Q4uM3XSq36bV3i01eyXhS2nsUF1ZSfA3X_1AqtZv64P4su04DUJuNCa3kuTl7yWLhXh95CgM0piK3QFl8LG6hf4L4dDfzfA6ZQHZ99D_mfkiLmfazK7FWMRI-BUtwOkWWzsRjjd7Txenm1P57-Rh3W1z03Rf3mnJlCm2Nvnv9zvVQne1jHUAvQ";
 
-type ChromeActive = "home" | "menu" | "order" | "reservation" | "about" | "auth" | "dashboard";
+type ChromeActive = "home" | "menu" | "order" | "reservation" | "about" | "auth" | "dashboard" | "gallery" | "nervosa" | "event";
 
 type PageHeroProps = {
   actions?: ReactNode;
